@@ -1,0 +1,160 @@
+body {
+   background-color: black;
+
+}
+
+#text {
+    background-color: black;
+    color: #ffffff;
+    padding: 10px;
+}
+
+#game {
+    max-width: 500px;
+    max-height: 1400px;
+    background-color: whitesmoke;
+    color: whitesmoke;
+    margin: 30px auto 0px;
+    padding: 10px;
+    border: 5px solid red;
+}
+
+#controls {
+    border: 1px solid red;
+    padding: 5px;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#stats {
+    border: 1px solid red;
+    padding: 15px;
+    color: black;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+
+}
+
+#monsterStats {
+    display: none;
+    border: 1px solid red;
+    padding: 5px;
+    color: whitesmoke;
+    background-color: red;
+}
+
+.stat {
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+button {
+    cursor: crosshair;
+    color: black;
+    background-color: yellow;
+    background-image: linear-gradient(rgb(204, 204, 9), orange);
+    border: 3px solid black;
+    width: 10rem;
+    height: 2.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    font-variant: small-caps;
+}
+
+
+
+.above {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: red;
+
+    animation-duration: 5s;
+    animation-name: arrows;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes arrows {
+    0% {
+        transform: scale(1.5);
+    }
+
+    100% {
+        color: maroon;
+    }
+}
+
+.picSize {
+    width: 4rem;
+    height: auto;
+}
+
+footer {
+    line-height: 1;
+    font-size: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h2 {
+    text-align: center;
+    font-style: italic;
+    color: green;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h3 {
+    color: yellow;
+}
+
+.dragon-pic {
+    height: 15vw;
+    width: 15vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dragon-fire {
+width: 20rem;
+height: auto;
+}
+
+.dragon-container {
+    
+    display: flex;
+    justify-content: right;
+    visibility: hidden;
+
+    animation-duration: 15s;
+    animation-name: across;
+    animation-iteration-count: infinite;
+    animation-direction: ;
+}
+
+@keyframes across {
+    0% {
+ visibility: hidden;
+     
+    }
+
+    25% {
+    visibility: visible;
+    }
+
+    100% {
+translate: -110vw 0;
+rotate: -10deg;
+    }
+}

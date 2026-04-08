@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="./index.css">
+    <title>RPG - Dragon Repeller</title>
+  </head>
+  <body>
+
+    <main id="game">
+      <section id="stats">
+        <img src="./pictures/ninja.png" class="picSize"> <span class="stat">XP: <strong><span id="xpText">0</span></strong></span>
+        <span class="stat">Health: <strong><span id="healthText">100</span></strong></span>
+        <span class="stat">Gold: <strong><span id="goldText">50</span></strong></span>
+      </section>
+
+      <section id="controls">
+        <button id="button1">Go to store</button>
+        <button id="button2">Go to cave</button>
+        <button id="button3">Fight dragon</button>
+      </section>
+
+      <section id="monsterStats">
+        <span class="stat">Monster Name: <strong><span id="monsterName"></span></strong></span>
+        <span class="stat">Health: <strong><span id="monsterHealth"></span></strong></span>
+      </section>
+      
+      <footer id="text">
+        <h2>Welcome to the game Dragon Repeller.
+            <img src="./pictures/dragon.png" class="dragon-pic">
+        </h2>
+        
+        <br> 
+        <span style="color: red;">!!!PLEASE HELP!!</span> You wake up to abunch of people screaming in the town you live in.
+        <br>
+        <br>
+
+        Your wife comes up screaming at you; You <span style="color: red;">"MUST"</span> defeat the Dragon that is preventing people from leaving the town.<br>
+
+         <h3>Currently: You are in the town square.
+         <br> Where do you want to go?</h3> 
+
+         <br><span class="above">&#8648;Use the buttons above&#8648;</span>
+      </footer>
+      
+    </main>
+<section class="dragon-container">
+<img src="./pictures/dragon-fire.png" alt="dragon-fire" class="dragon-fire">
+</section>
+
+    <script src="./index.js"></script>
+
+  </body>
+</html>
